@@ -99,7 +99,7 @@ Hyperparameters were tuned using cross-validated grid search.
 * Evaluation metric: **Mean Absolute Error (MAE)**
 * MAE is reported in original currency units $121870.88
 * Training and test errors are comparable, indicating good generalization
-Training: 0.74, Test set: 0.21
+Training: 0.7487, Test set: 0.7459
 
 ### Residual Analysis
 
